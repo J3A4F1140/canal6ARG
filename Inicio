@@ -1,0 +1,55 @@
+import React from 'react';
+
+function Inicio() {
+  // Funções para navegação (ajuste conforme seu roteamento, ex: react-router-dom)
+  const navigateTo = (path) => {
+    window.location.href = path;
+  };
+
+  return (
+    <div style={{
+      minHeight: '100vh',
+      background: '#fff',
+      display: 'flex',
+      flexDirection: 'column',
+      justifyContent: 'center',
+      alignItems: 'center'
+    }}>
+      <h1 style={{ color: '#222', marginBottom: '2rem' }}>Bem-vindo ao Canal 6 ARG</h1>
+      <div style={{ display: 'flex', gap: '1.5rem' }}>
+        <button
+          onClick={() => navigateTo('/sobre')}
+          style={{
+            padding: '1rem 2rem',
+            fontSize: '1.1rem',
+            background: '#007bff',
+            color: '#fff',
+            border: 'none',
+            borderRadius: '8px',
+            cursor: 'pointer',
+            transition: 'background 0.2s'
+          }}
+        >
+          Sobre Nós
+        </button>
+        <button
+          onClick={() => navigateTo('/contato')}
+          style={{
+            padding: '1rem 2rem',
+            fontSize: '1.1rem',
+            background: '#28a745',
+            color: '#fff',
+            border: 'none',
+            borderRadius: '8px',
+            cursor: 'pointer',
+            transition: 'background 0.2s'
+          }}
+        >
+          Contato
+        </button>
+      </div>
+    </div>
+  );
+}
+
+export default Inicio;
